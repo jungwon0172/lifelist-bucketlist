@@ -1,0 +1,5 @@
+free5|돈 안 드는 다섯 가지|오늘 바로 시작할 수 있어요|teen-fading-6,newlywed-prep-6,pre-marriage-fading-3,parenting-fading-4,retirement-fading-4
+parents|부모님과 함께|건강하실 때 먼저 하기|teen-fading-5,early-career-fading-4,pre-marriage-fading-4,pre-marriage-prep-6,parenting-fading-5
+money|돈 기초 다지기|순서대로 하면 석 달|early-career-prep-3,early-career-prep-0,early-career-prep-2,early-career-prep-5,early-career-prep-7
+couple|둘이서 시작하기|결혼 여부와 상관없이|newlywed-fading-3,newlywed-fading-4,newlywed-prep-1,newlywed-prep-6,newlywed-fading-5
+health|몸 챙기기|작게 시작해 오래 하기|university-prep-7,early-career-prep-4,pre-marriage-prep-7,empty-nest-prep-5,retirement-prep-7

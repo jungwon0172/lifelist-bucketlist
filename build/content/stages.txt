@@ -1,0 +1,8 @@
+teen|10대|10대|13~19세|🎒|teen-fading-0,teen-fading-5,teen-prep-2|부모님과 보내는 하루는 독립하면 급격히 줄고, 돈을 다루는 습관은 작은 돈일 때 배우는 것이 가장 싸요.
+university|대학생|20대 초|19~25세|🎓|university-fading-0,university-fading-2,university-prep-2|한 달짜리 시간은 취업하면 거의 사라져요. 여기에 경험을 정리하는 연습 하나를 더하면 다음 시기가 쉬워집니다.
+early-career|사회초년생|20대 중후반|24~32세|💼|early-career-fading-1,early-career-prep-0,early-career-prep-3|가입 기간과 저축 습관은 시간이 만들어주는 것이라 늦게 살 수 없어요. 혼자 살아보는 경험도 지금이 가장 가볍습니다.
+pre-marriage|미혼|20~30대|25~39세|💫|pre-marriage-fading-4,pre-marriage-prep-2,pre-marriage-prep-5|부모님의 체력은 기다려주지 않아요. 내 재정과 원하는 삶을 먼저 알아두면 어떤 선택을 하더라도 흔들리지 않습니다.
+newlywed|신혼|결혼 초|결혼 후 1~3년|💍|newlywed-fading-0,newlywed-prep-1,newlywed-prep-3|처음 정한 규칙이 오래가요. 돈과 돌봄의 규칙을 만들고, 둘만의 긴 시간을 한 번은 가져보세요.
+parenting|육아기|자녀 0~12세|자녀 0~12세|👶|parenting-fading-4,parenting-prep-2,parenting-prep-5|아이의 말은 기록하지 않으면 사라지고, 부부의 대화와 노후는 멈추면 다시 시작하기 어려워요.
+empty-nest|중년|자녀 독립 후|50대 전후|🏡|empty-nest-fading-1,empty-nest-prep-0,empty-nest-prep-5|체력이 있을 때 해볼 큰 결정 하나, 앞으로 들어올 돈의 지도, 그리고 다리 힘. 이 셋이 다음 30년을 받쳐줍니다.
+retirement|시니어|은퇴 전후|60세 전후부터|🌅|retirement-fading-0,retirement-prep-2,retirement-prep-4|체력이 드는 일은 먼저, 정리할 일은 판단이 또렷할 때. 이 순서만 지켜도 후회가 줄어요.

@@ -1,0 +1,33 @@
+apply|청약홈 (한국부동산원)|https://www.applyhome.co.kr/
+score|청약홈 청약가점 계산기|https://www.applyhome.co.kr/ap/apg/selectAddpntCalculatorView.do
+scoretab|하나은행 청약가점제 안내|https://www.kebhana.com/cont/houd/houd01/houd0104/index.jsp
+pub|법제처 생활법령, 공공분양 일반공급|https://easylaw.go.kr/CSP/CnpClsMainBtr.laf?popMenu=ov&csmSeq=1773&ccfNo=2&cciNo=2&cnpClsNo=1&menuType=onhunqna
+irp|토스뱅크, 연금저축과 IRP 세액공제|https://www.tossbank.com/articles/year-end-pension-savings
+credit|정책브리핑, 사회초년생 신용점수 관리|https://m.korea.kr/multi/visualNewsView.do?newsId=148930941
+credit2|정책브리핑, 국민연금 납부실적과 신용평가|https://www.korea.kr/news/policyNewsView.do?newsId=148874702
+check|질병관리청 국가건강정보포털, 국가건강검진|https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6671
+dbdc|정책브리핑, DB·DC·IRP의 차이|https://www.korea.kr/news/policyNewsView.do?newsId=148933284
+teenstay|정책브리핑, 청소년 숙박시설 이용|https://www.korea.kr/news/policyNewsView.do?newsId=148930496
+passport|외교부 여권안내|https://www.passport.go.kr/
+safe|외교부 해외안전여행|https://www.0404.go.kr/
+kosaf|한국장학재단|https://www.kosaf.go.kr/
+dep|금융감독원 금융상품한눈에|https://finlife.fss.or.kr/
+drive|한국도로교통공단 안전운전 통합민원|https://www.safedriving.or.kr/
+iros|대법원 인터넷등기소|https://www.iros.go.kr/
+hug|주택도시보증공사|https://www.khug.or.kr/
+card|고용24 국민내일배움카드|https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do
+ins|내보험찾아줌 (생명·손해보험협회)|https://cont.insure.or.kr/
+pre|법제처 생활법령, 임신 사전건강관리|https://www.easylaw.go.kr/CSA/template/hwp/csm/2604/1-1-1-2/parsed/content.view.html
+baby|법제처 생활법령, 부모급여와 아동수당|https://www.easylaw.go.kr/CSA/template/hwp/csm/2604/3-1-1-5/parsed/content.view.html
+baby27|복지로, 2027년 7월 개편 방안|https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1310283_1114.html
+leave|고용노동부, 육아휴직 안내|https://moel.go.kr/news/cardinfo/view.do?bbs_seq=20250900463
+leave2|고용24 배우자 출산휴가|https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?currentPageNo=1&recordCountPerPage=10&systClId=SC00000247&systId=SI00000395
+gift|법제처 생활법령, 증여재산공제|https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=93&ccfNo=5&cciNo=3&cnpClsNo=1
+nps|국민연금공단|https://www.nps.or.kr/
+npsage|국민연금공단, 받는 나이와 연기연금|https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0095M0.do
+vac|질병관리청 예방접종도우미|https://nip.kdca.go.kr/
+vol|1365 자원봉사포털|https://www.1365.go.kr/
+hf|한국주택금융공사, 주택연금 가입 요건|https://www.hf.go.kr/ko/sub03/sub03_01_01_01.do
+ltc|국민건강보험공단, 장기요양 신청|https://www.nhis.or.kr/static/html/wbda/c/wbdac02.html
+lst|국립연명의료관리기관|https://www.lst.go.kr/
+lstlaw|법제처 생활법령, 사전연명의료의향서|https://www.easylaw.go.kr/CSA/template/hwp/csm/1663/2-1-1-6/parsed/content.view.html
