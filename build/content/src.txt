@@ -21,7 +21,7 @@ pre|법제처 생활법령, 임신 사전건강관리|https://www.easylaw.go.kr/
 baby|법제처 생활법령, 부모급여와 아동수당|https://www.easylaw.go.kr/CSA/template/hwp/csm/2604/3-1-1-5/parsed/content.view.html
 baby27|복지로, 2027년 7월 개편 방안|https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1310283_1114.html
 leave|고용노동부, 육아휴직 안내|https://moel.go.kr/news/cardinfo/view.do?bbs_seq=20250900463
-leave2|고용24 배우자 출산휴가|https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?currentPageNo=1&recordCountPerPage=10&systClId=SC00000247&systId=SI00000395
+leave2|고용노동부, 배우자 출산전후휴가 안내(2026년 9월)|https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19964
 gift|법제처 생활법령, 증여재산공제|https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=93&ccfNo=5&cciNo=3&cnpClsNo=1
 nps|국민연금공단|https://www.nps.or.kr/
 npsage|국민연금공단, 받는 나이와 연기연금|https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0095M0.do
